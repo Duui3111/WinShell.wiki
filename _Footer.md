@@ -1,1 +1,1 @@
-WinShell
+Copyright © WinShell 2020
